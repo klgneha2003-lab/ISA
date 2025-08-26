@@ -1,0 +1,3 @@
+Read me,
+To the evaluator, 
+This project is still to be completed as I haven't yet done the mapping between the opcodes and HDL.

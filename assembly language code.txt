@@ -1,0 +1,7 @@
+ LDI R1, 3
+        LDI R2, 3
+_add:   ADD R1, R2
+        CMP R1, 6
+        BEQ _halt
+        BNE _add
+_halt:  HLT

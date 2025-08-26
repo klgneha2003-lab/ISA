@@ -1,0 +1,8 @@
+equivalent hex code based on OPCODES
+8203
+8403
+1280
+9206
+A001
+B1FC
+F000
